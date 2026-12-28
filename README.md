@@ -14,9 +14,9 @@
 ## 下载 / Download
 
 <!-- release-info:start -->
-RimWorld 1.6 / 1.7 · Beta v0.4.17
+RimWorld 1.6 / 1.7 · Beta v0.4.18
 
-[下载 v0.4.17 ZIP](https://github.com/ALANotFound/RimHonkai-Releases/releases/download/v0.4.17/RimHonkai_0.4.17.zip) · [本版更新说明](https://github.com/ALANotFound/RimHonkai-Releases/releases/tag/v0.4.17) · [历史版本](https://github.com/ALANotFound/RimHonkai-Releases/releases) · [Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3790844690)
+[下载 v0.4.18 ZIP](https://github.com/ALANotFound/RimHonkai-Releases/releases/download/v0.4.18/RimHonkai_0.4.18.zip) · [本版更新说明](https://github.com/ALANotFound/RimHonkai-Releases/releases/tag/v0.4.18) · [历史版本](https://github.com/ALANotFound/RimHonkai-Releases/releases) · [Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3790844690)
 <!-- release-info:end -->
 
 1. 下载 `RimHonkai_<版本>.zip`
