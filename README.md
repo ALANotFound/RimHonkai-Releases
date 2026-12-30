@@ -14,16 +14,34 @@
 ## 下载 / Download
 
 <!-- release-info:start -->
-RimWorld 1.6 / 1.7 · Beta v0.4.18
 
-[下载 v0.4.18 ZIP](https://github.com/ALANotFound/RimHonkai-Releases/releases/download/v0.4.18/RimHonkai_0.4.18.zip) · [本版更新说明](https://github.com/ALANotFound/RimHonkai-Releases/releases/tag/v0.4.18) · [历史版本](https://github.com/ALANotFound/RimHonkai-Releases/releases) · [Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3790844690)
+**边缘崩坏 v0.4.18** · RimWorld 1.6 / 1.7 · Beta
+
+加入崩坏能、律者权能、崩坏兽、派系和科技等玩法。
+
+**本 ZIP 只包含「边缘崩坏」一个 Mod。** 本体只需 Harmony，无需群像或框架。
+
+**[下载 RimHonkai_0.4.18.zip](https://github.com/ALANotFound/RimHonkai-Releases/releases/download/v0.4.18/RimHonkai_0.4.18.zip)** · [Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3790844690)
+
+### 边缘崩坏系列怎么选？
+
+| 想玩什么 | 分别下载 | 加载顺序（仅列相关 Mod） |
+| --- | --- | --- |
+| 只玩本体 | [边缘崩坏](https://github.com/ALANotFound/RimHonkai-Releases) | Harmony → 本体 |
+| 只用崩坏外观 | [群像外观框架](https://github.com/ALANotFound/Ensemble-Appearance-Releases) + [边缘崩坏群像](https://github.com/ALANotFound/RimHonkai-Characters-Releases) | Harmony → HAR → 框架 → 群像 |
+| 玩法和外观一起用 | [边缘崩坏](https://github.com/ALANotFound/RimHonkai-Releases) + [群像外观框架](https://github.com/ALANotFound/Ensemble-Appearance-Releases) + [边缘崩坏群像](https://github.com/ALANotFound/RimHonkai-Characters-Releases) | Harmony → HAR → 本体 → 框架 → 群像 |
+
+三种装法都需要 [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077)。使用群像时另装 [Humanoid Alien Races（HAR）](https://steamcommunity.com/sharedfiles/filedetails/?id=839005762)，框架最低版本见所选群像包说明。Biotech 可选。
+
+### 手动安装
+
+1. 更新前先备份存档。按表格到各自页面下载玩家 ZIP，跳过 `Source code`、校验文件和清单。
+2. 将解压出的 `RimHonkai` 文件夹放入游戏的 `Mods` 目录，确认路径为 `Mods/RimHonkai/About/About.xml`。
+3. 按上表启用并排序，重启游戏。
+
+[本版更新说明](https://github.com/ALANotFound/RimHonkai-Releases/releases/tag/v0.4.18) · [历史版本](https://github.com/ALANotFound/RimHonkai-Releases/releases)
+
 <!-- release-info:end -->
-
-1. 下载 `RimHonkai_<版本>.zip`
-2. 解压得到 `RimHonkai/` 文件夹
-3. 将整个 `RimHonkai/` 文件夹放入 RimWorld 的 `Mods/` 目录
-4. **必须**订阅 [Harmony](steam://url/CommunityFilePage/2009463077)
-5. 游戏内启用本 Mod，加载顺序置于 Harmony 之后
 
 ## 内容与反馈
 
