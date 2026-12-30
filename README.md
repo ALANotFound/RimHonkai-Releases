@@ -15,13 +15,13 @@
 
 <!-- release-info:start -->
 
-**边缘崩坏 v0.4.18** · RimWorld 1.6 / 1.7 · Beta
+**边缘崩坏 v0.5.0** · RimWorld 1.6 / 1.7 · Beta
 
 加入崩坏能、律者权能、崩坏兽、派系和科技等玩法。
 
 **本 ZIP 只包含「边缘崩坏」一个 Mod。** 本体只需 Harmony，无需群像或框架。
 
-**[下载 RimHonkai_0.4.18.zip](https://github.com/ALANotFound/RimHonkai-Releases/releases/download/v0.4.18/RimHonkai_0.4.18.zip)** · [Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3790844690)
+**[下载 RimHonkai_0.5.0.zip](https://github.com/ALANotFound/RimHonkai-Releases/releases/download/v0.5.0/RimHonkai_0.5.0.zip)** · [Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3790844690)
 
 ### 边缘崩坏系列怎么选？
 
@@ -39,7 +39,7 @@
 2. 将解压出的 `RimHonkai` 文件夹放入游戏的 `Mods` 目录，确认路径为 `Mods/RimHonkai/About/About.xml`。
 3. 按上表启用并排序，重启游戏。
 
-[本版更新说明](https://github.com/ALANotFound/RimHonkai-Releases/releases/tag/v0.4.18) · [历史版本](https://github.com/ALANotFound/RimHonkai-Releases/releases)
+[本版更新说明](https://github.com/ALANotFound/RimHonkai-Releases/releases/tag/v0.5.0) · [历史版本](https://github.com/ALANotFound/RimHonkai-Releases/releases)
 
 <!-- release-info:end -->
 
